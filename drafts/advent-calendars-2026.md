@@ -5,9 +5,9 @@ Coverage: calendars verified through web search on Qiita (main platform), plus
 Adventar and company blogs where noted. This is a search-based survey, not
 Qiita's official exhaustive list; small org calendars may be missed.
 
-## A. Trading / quant community calendars
+## Trading / quant community calendars
 
-### A1. botter (slug: `botter`) — the long-running bot-trading lineage
+### botter (slug: `botter`) — the long-running bot-trading lineage
 - 2017: predecessor community calendar "暗号通貨" (Qiita) already carried
   systematic-trading posts (e.g. Dec 3, "ビットコインのシステムトレードを
   4ヶ月やって得た気づき"; Dec 17, bitFlyer API FX bot).
@@ -27,7 +27,7 @@ Qiita's official exhaustive list; small org calendars may be missed.
   Day 1 (@blog_UKI) was published on note as a survey of botter AI-agent use.
   https://qiita.com/advent-calendar/2026/botter
 
-### A2. マケデコ / Market API (J-Quants community)
+### マケデコ / Market API (J-Quants community)
 - 2022: "マケデコ&J-Quants Advent Calendar", slug `market-jquants`.
   https://qiita.com/advent-calendar/2022/market-jquants
 - 2023–2026: slug `market-api`. Scope: FX / JP stocks / US stocks / crypto
@@ -42,15 +42,15 @@ Qiita's official exhaustive list; small org calendars may be missed.
   - https://qiita.com/advent-calendar/2025/market-api
   - https://qiita.com/advent-calendar/2026/market-api
 
-### A3. Numerai (Adventar)
+### Numerai (Adventar)
 - "Numerai Advent Calendar" on Adventar (calendar id 7631, cited in a botter
   link collection; year not confirmed from the sources checked). Quant /
-  data-science competition for stock-market prediction — adjacent to A1/A2.
+  data-science competition for stock-market prediction — adjacent to the botter and マケデコ calendars.
   https://adventar.org/calendars/7631
 
-## B. Financial IT / fintech calendars
+## Financial IT / fintech calendars
 
-### B1. Payments theme by PAY (PAY.JP) — sponsor "present" calendars, Qiita
+### Payments theme by PAY (PAY.JP) — sponsor "present" calendars, Qiita
 - 2024: "決済を実装した体験談や決済サービス（クレカ、QRコード、何でもOK！）"
   https://qiita.com/advent-calendar/2024/payjp-02
 - 2025: two calendars —
@@ -59,7 +59,7 @@ Qiita's official exhaustive list; small org calendars may be missed.
   https://qiita.com/advent-calendar/2025/payjp-01
   https://qiita.com/advent-calendar/2025/payjp-02
 
-### B2. NRI (Nomura Research Institute) — the incumbent financial-IT presence
+### NRI (Nomura Research Institute) — the incumbent financial-IT presence
 NRI's own calendar index (on its 2025 page) lists:
 - NRI OpenStandia: 2022, 2023, 2024 (2024 also had an IAM edition and a
   midPoint edition) — OSS / identity-management arm, not finance-specific.
@@ -68,7 +68,7 @@ NRI's own calendar index (on its 2025 page) lists:
   https://qiita.com/advent-calendar/2025/nri-xpalette
   https://qiita.com/advent-calendar/2026/nri-xpalette
 
-### B3. Other fintech / financial org calendars (Qiita)
+### Other fintech / financial org calendars (Qiita)
 - 株式会社ペイメントフォー (payments, ex-?) — 2026 org calendar.
   https://qiita.com/advent-calendar/2026/paymentfor
 - コインチェック (Coincheck, crypto exchange) — 2026 org calendar,
@@ -82,7 +82,7 @@ NRI's own calendar index (on its 2025 page) lists:
 - Merpay — 2019 org calendar on Qiita.
   https://qiita.com/advent-calendar/2019/merpay
 
-### B4. Fintech calendars on company blogs (off-Qiita)
+### Fintech calendars on company blogs (off-Qiita)
 - Merpay & Mercoin Advent Calendar 2024 / 2025 — Mercari engineering blog;
   2025 includes a Payment Platform year-in-review (Dec 19).
   https://engineering.mercari.com/blog/entry/20251126-merpay-mercoin-advent-calendar-2025/
@@ -93,12 +93,12 @@ NRI's own calendar index (on its 2025 page) lists:
   household-finance app).
   https://blog.smartbank.co.jp/entry/sb_advent_calendar_2024_day20
 
-### B5. Adjacent tech theme
+### Adjacent tech theme
 - Blockchain — Qiita 2026: tokenized stocks, RWA, stablecoins named as
   2026 topics; blockchain tech in general, not trading.
   https://qiita.com/advent-calendar/2026/blockchain
 
-## C. Findings / gaps
+## Findings / gaps
 - The trading side is concentrated in exactly two durable communities —
   botter (2017→2026, crypto-born, now asset-agnostic + AI) and マケデコ
   (2022→2026, J-Quants / Market API centred). No other quant/strategy
