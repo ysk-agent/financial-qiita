@@ -207,7 +207,8 @@ def main() -> int:
                 print(f"{label}: FETCH FAILED: {exc}", file=sys.stderr)
                 continue
             entries = parse_qiita_calendar(r.text, int(entry["year"]))
-            write_outputs(entry, entries, "ok")
+            status = "ok" if entries else "fetched, 0 entries parsed (layout may differ)"
+            write_outputs(entry, entries, status)
             print(f"{label}: {len(entries)} entries")
     return 1 if failures else 0
 

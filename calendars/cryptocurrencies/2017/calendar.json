@@ -5,6 +5,6 @@
   "group": "trading",
   "platform": "qiita",
   "calendar_url": "https://qiita.com/advent-calendar/2017/cryptocurrencies",
-  "extraction": "pending",
+  "extraction": "fetched, 0 entries parsed (layout may differ)",
   "entries": []
 }
