@@ -1,0 +1,10 @@
+{
+  "name": "bitFlyer",
+  "slug": "bitflyer",
+  "year": 2022,
+  "group": "financial-it",
+  "platform": "qiita",
+  "calendar_url": "https://qiita.com/advent-calendar/2022/bitflyer",
+  "extraction": "pending",
+  "entries": []
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Numerai Advent Calendar",
+  "slug": "numerai",
+  "year": null,
+  "group": "trading",
+  "platform": "adventar",
+  "calendar_url": "https://adventar.org/calendars/7631",
+  "extraction": "unsupported",
+  "entries": []
+}

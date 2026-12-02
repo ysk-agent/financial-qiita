@@ -1,0 +1,10 @@
+{
+  "name": "仮想通貨botter",
+  "slug": "botter",
+  "year": 2021,
+  "group": "trading",
+  "platform": "qiita",
+  "calendar_url": "https://qiita.com/advent-calendar/2021/botter",
+  "extraction": "pending",
+  "entries": []
+}

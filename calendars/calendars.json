@@ -1,0 +1,33 @@
+{
+  "note": "Registry for scripts/extract_calendars.py. platform 'qiita' entries are extracted automatically; other platforms keep a directory with calendar.json only (extraction: unsupported).",
+  "calendars": [
+    {"slug": "cryptocurrencies", "year": 2017, "name": "暗号通貨", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2017/cryptocurrencies"},
+    {"slug": "botter", "year": 2021, "name": "仮想通貨botter", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2021/botter"},
+    {"slug": "botter", "year": 2022, "name": "仮想通貨botter", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2022/botter"},
+    {"slug": "botter", "year": 2023, "name": "仮想通貨botter", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2023/botter"},
+    {"slug": "botter", "year": 2024, "name": "仮想通貨botter", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2024/botter"},
+    {"slug": "botter", "year": 2025, "name": "仮想通貨botter", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2025/botter"},
+    {"slug": "botter", "year": 2026, "name": "botter／AI投資", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2026/botter"},
+    {"slug": "market-jquants", "year": 2022, "name": "マケデコ&J-Quants", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2022/market-jquants"},
+    {"slug": "market-api", "year": 2023, "name": "マケデコ", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2023/market-api"},
+    {"slug": "market-api", "year": 2024, "name": "マケデコ", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2024/market-api"},
+    {"slug": "market-api", "year": 2025, "name": "マケデコ", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2025/market-api"},
+    {"slug": "market-api", "year": 2026, "name": "マケデコ", "group": "trading", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2026/market-api"},
+    {"slug": "numerai", "year": null, "name": "Numerai Advent Calendar", "group": "trading", "platform": "adventar", "url": "https://adventar.org/calendars/7631"},
+    {"slug": "payjp-02", "year": 2024, "name": "決済を実装した体験談や決済サービス by PAY", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2024/payjp-02"},
+    {"slug": "payjp-01", "year": 2025, "name": "オンライン決済サービスPAY.JPを使ってみた by PAY", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2025/payjp-01"},
+    {"slug": "payjp-02", "year": 2025, "name": "決済を実装した体験談や決済関連 by PAY", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2025/payjp-02"},
+    {"slug": "nri-xpalette", "year": 2025, "name": "NRI xPalette", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2025/nri-xpalette"},
+    {"slug": "nri-xpalette", "year": 2026, "name": "NRI xPalette", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2026/nri-xpalette"},
+    {"slug": "paymentfor", "year": 2026, "name": "株式会社ペイメントフォー", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2026/paymentfor"},
+    {"slug": "coincheck", "year": 2026, "name": "コインチェック", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2026/coincheck"},
+    {"slug": "bitflyer", "year": 2022, "name": "bitFlyer", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2022/bitflyer"},
+    {"slug": "moneyforward", "year": 2022, "name": "Money Forward Engineering", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2022/moneyforward"},
+    {"slug": "merpay", "year": 2019, "name": "Merpay", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2019/merpay"},
+    {"slug": "blockchain", "year": 2026, "name": "Blockchain", "group": "financial-it", "platform": "qiita", "url": "https://qiita.com/advent-calendar/2026/blockchain"},
+    {"slug": "merpay-mercoin", "year": 2024, "name": "Merpay & Mercoin Advent Calendar", "group": "financial-it", "platform": "mercari-blog", "url": "https://engineering.mercari.com/blog/entry/20251126-merpay-mercoin-advent-calendar-2025/"},
+    {"slug": "merpay-mercoin", "year": 2025, "name": "Merpay & Mercoin Advent Calendar", "group": "financial-it", "platform": "mercari-blog", "url": "https://engineering.mercari.com/blog/entry/20251126-merpay-mercoin-advent-calendar-2025/"},
+    {"slug": "kyash", "year": 2025, "name": "Kyash Advent Calendar", "group": "financial-it", "platform": "kyash-blog", "url": "https://blog.kyash.co/entry/2025/12/25/234707"},
+    {"slug": "smartbank", "year": 2024, "name": "株式会社スマートバンク Advent Calendar", "group": "financial-it", "platform": "smartbank-blog", "url": "https://blog.smartbank.co.jp/entry/sb_advent_calendar_2024_day20"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "マケデコ",
+  "slug": "market-api",
+  "year": 2023,
+  "group": "trading",
+  "platform": "qiita",
+  "calendar_url": "https://qiita.com/advent-calendar/2023/market-api",
+  "extraction": "pending",
+  "entries": []
+}
