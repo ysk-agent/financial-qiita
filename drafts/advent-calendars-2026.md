@@ -18,6 +18,9 @@ Qiita's official exhaustive list; small org calendars may be missed.
   - 2025: 43 participants, 144 followers. Crypto-bot topics in general;
     2025 entries already spill into stocks ("お前も日本株botterに転生してみないか").
   - https://qiita.com/advent-calendar/2021/botter
+  - https://qiita.com/advent-calendar/2022/botter
+  - https://qiita.com/advent-calendar/2023/botter
+  - https://qiita.com/advent-calendar/2024/botter
   - https://qiita.com/advent-calendar/2025/botter
 - 2026: renamed "botter／AI投資" — bot trading on any asset class, plus
   AI-for-investing without a bot. 30 participants, 82 followers at check time.
@@ -34,6 +37,7 @@ Qiita's official exhaustive list; small org calendars may be missed.
   - 2025: entries incl. stochastic-vol correlation modelling, J-Quants API V2
     release post by the J-Quants team, "LLM×トレーディング".
   - 2026: Series 1 full; Series 2 running in parallel.
+  - https://qiita.com/advent-calendar/2023/market-api
   - https://qiita.com/advent-calendar/2024/market-api
   - https://qiita.com/advent-calendar/2025/market-api
   - https://qiita.com/advent-calendar/2026/market-api
